@@ -1,8 +1,8 @@
-FROM openjdk
-# FROM python
+#FROM openjdk
+FROM python
 WORKDIR /app
 COPY . /app
-RUN javac test.java
-# RUN python hello.py
-# CMD ["python", "hello.py"]
-CMD ["java", "test"]
+#RUN javac test.java
+RUN python test2.py
+CMD ["python", "test2.py"]
+#CMD ["java", "test"]
